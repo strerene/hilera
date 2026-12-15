@@ -14,24 +14,24 @@
   },
   "dependencies": {
     "@solidjs/meta": "2.0.0",
-    "@solidjs/router": "2.0.0",
-    "@solidjs/web": "2.0.1",
+    "@solidjs/router": "2.0.1",
+    "@solidjs/web": "2.0.5",
     "peerjs": "^1.5.5",
-    "solid-js": "2.0.1"
+    "solid-js": "2.0.5"
   },
   "engines": {
     "node": ">=24"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "3.0.1",
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/bun": "^1.0.0",
-    "@types/node": "^24.0.0",
-    "daisyui": "^5.7.28",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/bun": "^1.4.5",
+    "@types/node": "^24.19.5",
+    "daisyui": "^5.8.3",
     "filesystem-routing": "0.5.0",
     "prerender-crawler": "^0.3.0",
-    "tailwindcss": "^4.3.3",
-    "typescript": "^5.0.0",
-    "vite": "^8.3.8"
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.4"
   }
 }
