@@ -272,6 +272,24 @@
   border-block: 3px solid var(--color-ink);
   background: var(--color-brutal-yellow);
   transform: rotate(-1deg);
+  /* Fade the band out at both ends so its inset edges dissolve into the
+     page instead of cutting off hard. The mask is fixed to this container,
+     so the fades stay put while the track scrolls underneath. A narrow
+     taper keeps the dissolve subtle. */
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 4%,
+    black 96%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 4%,
+    black 96%,
+    transparent 100%
+  );
 }
 
 .landing-marquee-track {
